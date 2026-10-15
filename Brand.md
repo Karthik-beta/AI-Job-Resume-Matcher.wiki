@@ -2,7 +2,7 @@
 
 <p>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="images/lockup-dark.svg">
+    <source media="(prefers-color-scheme: dark)" srcset="https://github.com/Karthik-beta/AI-Job-Resume-Matcher/wiki/images/lockup-dark.svg">
     <img src="images/lockup.svg" height="48" alt="Job Matcher">
   </picture>
 </p>
